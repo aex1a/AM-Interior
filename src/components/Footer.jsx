@@ -4,10 +4,7 @@ import { withBase } from '../utils/assetPath.js'
 
 
 const DEFAULT_CREDITS = [
-  { name: 'BUENAOBRA', href: 'https://www.facebook.com/r.kiveeele' },
-  { name: 'CUNANAN', href: 'https://www.facebook.com/jheneil10' },
-  { name: 'NOOL', href: 'https://www.facebook.com/alexia28nool/' },
-  { name: 'PANGILINAN', href: 'https://www.facebook.com/katherine.grace.pangilinan.14' },
+  { name: 'NOOL', href: 'https://www.facebook.com/alexia28nool/' }
 ]
 
 const DEFAULT_TERMS =
